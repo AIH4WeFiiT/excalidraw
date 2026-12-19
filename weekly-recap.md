@@ -1,29 +1,31 @@
-# Récap concurrentiel — 18/12/2026
+# Récap concurrentiel — 19/12/2026
 
-Période couverte : du 11/12/2026 au 18/12/2026 (7 jours)
+Période couverte : du 12/12/2026 au 19/12/2026 (7 jours)
 
 ## Impact fort
-- Figma — 15/12/2026 — FigJam, Specs, and Slides now available in ChatGPT — https://www.figma.com/release-notes/?title=figjam-specs-and-slides-now-in-chatgpt
-  Pourquoi : le tableau blanc FigJam s'intègre directement dans ChatGPT, un point d'entrée où Excalidraw est aussi en concurrence.
-- Figma — 15/12/2026 — Figma agent gets new workflows — https://www.figma.com/release-notes/?title=december-updates-to-the-figma-agent
-  Pourquoi : l'IA de Figma qui agit sur les designs progresse (détail non disponible dans la source), un terrain clé pour Excalidraw.
+- Figma — 16/12/2026 — Figma's agent is now in Slack — https://figma.slack.com/marketplace/A01N2QYSA81-figma
+  Pourquoi : une IA qui modifie des maquettes et résume des discussions FigJam depuis Slack, c'est à la fois de l'IA sur les dessins et de l'intégration dans d'autres outils.
+- Figma — 15/12/2026 — December updates to the Figma agent — https://www.figma.com/blog/9-figma-agent-updates/
+  Pourquoi : l'assistant IA qui crée et modifie des designs gagne mémoire, vidéos et appel via @Figma en commentaire, ce qui renforce la génération de visuels par IA.
+- Figma — 15/12/2026 — FigJam, Specs, and Slides, now in ChatGPT — https://chatgpt.com/plugins/figma?open_in_app
+  Pourquoi : le tableau blanc FigJam devient utilisable depuis ChatGPT pour brainstormer, soit un tableau blanc piloté par IA et intégré dans un autre outil.
 
 ## Impact moyen
-- Figma — 16/12/2026 — Figma agent answers in Slack threads — https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack
-  Pourquoi : un connecteur Slack qui permet d'agir sur les retours d'équipe sans quitter la messagerie, une attente voisine des utilisateurs d'Excalidraw.
-- Figma — 14/12/2026 — Connectors now browsable in Figma Community — https://www.figma.com/release-notes/?title=discover-connectors-in-the-community
-  Pourquoi : un catalogue de connecteurs renforce l'écosystème d'intégrations de Figma.
+- Figma — 17/12/2026 — Figma Specs updates — https://help.figma.com/hc/en-us/articles/44049066011671-Guide-to-Specs-in-Figma
+  Pourquoi : mentions, vidéos, liens Figma intégrés et export PDF dans les documents, des fonctions de partage et de documentation voisines du tableau blanc.
+- Figma — 14/12/2026 — Discover connectors in the Community — https://www.figma.com/community/connectors
+  Pourquoi : un catalogue de connecteurs pour échanger des données avec d'autres outils, une attente possible des utilisateurs d'Excalidraw.
 
 ## Impact faible
-- Figma — 16/12/2026 — Design system guidelines get easier to manage — https://www.figma.com/release-notes/?title=more-ways-to-manage-guidelines
-  Pourquoi : la gestion de design systems est éloignée du tableau blanc et des diagrammes.
-- Figma — 14/12/2026 — Figma outbound IP ranges can be allowlisted — https://www.figma.com/release-notes/?title=allow-figmas-outbound-ip-addresses
-  Pourquoi : réglage réseau et sécurité pour les administrateurs d'entreprise.
+- Figma — 17/12/2026 — Managed authorization for Figma in ChatGPT — https://help.figma.com/hc/en-us/articles/41992841175959-Set-up-enterprise-managed-authorization-for-Figma-MCP
+  Pourquoi : configuration SSO réservée aux admins d'entreprise.
+- Figma — 16/12/2026 — More ways to manage guidelines — https://help.figma.com/hc/en-us/articles/43509372175511-Add-guidelines-files-to-a-design-library
+  Pourquoi : gestion des règles de bibliothèques de design, sans rapport avec le tableau blanc.
+- Figma — 14/12/2026 — Allow Figma's Outbound IP Addresses — https://help.figma.com/hc/en-us/articles/45639871510295-Allow-Figma-s-outbound-IP-addresses
+  Pourquoi : sujet réseau et sécurité d'entreprise.
 
 ## Rien de livré sur la période
-- tldraw : aucune release sur la période (sources consultées jusqu'au 17/12 vers 14h35 UTC ; dernière release v5.7.0 du 02/12/2026).
-- Whimsical : aucune release sur la période (flux consulté jusqu'au 16/12 à 01h45 UTC ; dernière release le 03/12/2026).
-- Lucidchart : aucune release sur la période (page officielle non ouverte ; dernières notes publiées le 08/12/2026).
-
-## Subagents en échec
-- miro-releases-fetcher : aucune page des annonces Miro n'a pu être ouverte (autorisation d'accès restée sans réponse), donc rien n'a pu être vérifié.
+- tldraw : aucune release sur la période (dernière : v5.7.0 le 02/12/2026).
+- Miro : aucune release sur la période (dernière : « Laser pointer » le 08/12/2026).
+- Whimsical : aucune release datée sur la période. Les releases 2026.15 (Agent attribution) et 2026.14 (Images in mind maps) n'affichent pas de date, la 2026.15 est peut-être sortie pendant la période sans que rien ne le confirme.
+- Lucidchart : aucune release sur la période (dernière : notes de novembre publiées le 08/12/2026).

@@ -3,33 +3,29 @@
 Période couverte : du 14/12/2026 au 21/12/2026 (7 jours)
 
 ## Impact fort
-- Figma — 15/12/2026 — FigJam, Specs, and Slides now available in ChatGPT — https://www.figma.com/release-notes/?title=figjam-specs-and-slides-now-in-chatgpt
-  Pourquoi : le tableau blanc FigJam s'intègre directement dans ChatGPT, un point d'entrée où Excalidraw est aussi en concurrence.
-- Figma — 15/12/2026 — Figma agent gets new workflows — https://www.figma.com/release-notes/?title=december-updates-to-the-figma-agent
-  Pourquoi : l'IA de Figma qui agit sur les designs progresse (détail non disponible dans la source), un terrain clé pour Excalidraw.
+- Figma — 16/12/2026 — Figma's agent is now in Slack — https://help.figma.com/hc/en-us/articles/45482664579095
+  Pourquoi : une IA qui crée des prototypes et résume des conversations dans un tableau blanc FigJam depuis Slack, c'est de la génération IA plus de l'intégration dans un autre outil.
+- Figma — 15/12/2026 — FigJam, Specs, and Slides, now in ChatGPT — https://chatgpt.com/plugins/figma?open_in_app
+  Pourquoi : on peut faire un brainstorming à plusieurs, en direct, dans un tableau blanc depuis ChatGPT : tableau blanc, collaboration en temps réel et intégration à la fois.
+- Figma — 15/12/2026 — December updates to the Figma agent — https://www.figma.com/blog/9-figma-agent-updates/
+  Pourquoi : l'agent qui modifie les designs gagne en capacités (mémoire, choix du modèle, mention en commentaire), ce qui relève la barre de l'IA qui génère et modifie des dessins.
 
 ## Impact moyen
-- Figma — 17/12/2026 — Figma Specs gets richer context and teammate feedback — https://www.figma.com/release-notes/?title=figma-specs-updates
-  Pourquoi : le recueil de retours des collègues relève des commentaires et de la collaboration asynchrone que les utilisateurs d'Excalidraw peuvent attendre.
-- Figma — 16/12/2026 — Figma agent answers in Slack threads — https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack
-  Pourquoi : un connecteur Slack qui permet d'agir sur les retours d'équipe sans quitter la messagerie, une attente voisine des utilisateurs d'Excalidraw.
-- Figma — 14/12/2026 — Connectors now browsable in Figma Community — https://www.figma.com/release-notes/?title=discover-connectors-in-the-community
-  Pourquoi : un catalogue de connecteurs renforce l'écosystème d'intégrations de Figma.
+- Figma — 17/12/2026 — Figma Specs updates — https://help.figma.com/hc/en-us/articles/44049066011671-Guide-to-Specs-in-Figma
+  Pourquoi : mentions, vidéos, liens intégrés et export PDF dans les documents sont des fonctions voisines de partage et de documentation.
+- Figma — 14/12/2026 — Discover connectors in the Community — https://www.figma.com/community/connectors
+  Pourquoi : un catalogue de connecteurs vers d'autres outils, une attente proche des utilisateurs d'Excalidraw.
 
 ## Impact faible
-- Figma — 17/12/2026 — Figma in ChatGPT gets managed authorization — https://www.figma.com/release-notes/?title=managed-authorization-for-figma-in-chatgpt
-  Pourquoi : réglage d'administration SSO réservé aux offres Enterprise et Organization.
-- Figma — 16/12/2026 — Design system guidelines get easier to manage — https://www.figma.com/release-notes/?title=more-ways-to-manage-guidelines
-  Pourquoi : la gestion de design systems est éloignée du tableau blanc et des diagrammes.
-- Figma — 14/12/2026 — Figma outbound IP ranges can be allowlisted — https://www.figma.com/release-notes/?title=allow-figmas-outbound-ip-addresses
-  Pourquoi : réglage réseau et sécurité pour les administrateurs d'entreprise.
+- Figma — 17/12/2026 — Managed authorization for Figma in ChatGPT — https://help.figma.com/hc/en-us/articles/41992841175959-Set-up-enterprise-managed-authorization-for-Figma-MCP
+  Pourquoi : réglage d'administration réservé aux offres Enterprise et Organization.
+- Figma — 16/12/2026 — More ways to manage guidelines — https://help.figma.com/hc/en-us/articles/43509372175511-Add-guidelines-files-to-a-design-library
+  Pourquoi : gestion des règles de design system, sans rapport avec le tableau blanc.
+- Figma — 14/12/2026 — Allow Figma's Outbound IP Addresses — https://help.figma.com/hc/en-us/articles/45639871510295-Allow-Figma-s-outbound-IP-addresses
+  Pourquoi : sujet réseau et sécurité.
 
 ## Rien de livré sur la période
-- Whimsical : aucune release sur la période (flux officiel consulté ; dernière release 2026.15 du 03/12/2026).
-- Lucidchart : aucune release sur la période (page officielle non ouverte ; dernières notes publiées le 08/12/2026, rien trouvé par recherche web pour décembre).
-
-## Subagents en échec
-- miro-releases-fetcher : aucune page des annonces Miro n'a pu être ouverte (autorisation d'accès restée sans réponse), donc rien n'a pu être vérifié.
-- tldraw-releases-fetcher : aucune page datée n'a pu être ouverte (autorisation restée sans réponse) ; v5.6.0, v5.6.1 et v5.7.0 sont listées sans date, donc aucune release n'a pu être confirmée sur la période.
-
-Notes : les releases Figma proviennent de la copie releases.sh du 21/12/2026, la page officielle n'ayant pas pu être ouverte.
+- tldraw : aucune release sur la période (dernière version v5.7.0 du 02/12/2026).
+- Miro : aucune release sur la période (dernière annonce le 08/12/2026).
+- Whimsical : aucune release datée sur la période ; les versions 2026.14 et 2026.15 ne sont pas datées sur le site, donc impossible de savoir si elles tombent dans la période.
+- Lucidchart : aucune release sur la période (dernières notes Lucid Suite publiées le 08/12/2026).

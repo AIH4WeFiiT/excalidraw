@@ -1,28 +1,24 @@
-# Récap concurrentiel — 23/12/2026
+# Récap concurrentiel — 24/12/2026
 
-Période couverte : du 16/12/2026 au 23/12/2026 (7 jours)
+Période couverte : du 17/12/2026 au 24/12/2026 (7 jours)
 
 ## Impact fort
 Aucune release.
 
 ## Impact moyen
-- Figma — 17/12/2026 — Figma Specs gets richer context and teammate feedback — https://www.figma.com/release-notes/?title=figma-specs-updates
-  Pourquoi : le recueil de retours des collègues relève des commentaires et de la collaboration asynchrone que les utilisateurs d'Excalidraw peuvent attendre.
-- Figma — 16/12/2026 — Figma agent answers in Slack threads — https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack
-  Pourquoi : un connecteur Slack qui permet d'agir sur les retours d'équipe sans quitter la messagerie, une attente voisine des utilisateurs d'Excalidraw.
+- Figma — 17/12/2026 — Figma Specs updates — https://www.figma.com/release-notes/?title=figma-specs-updates
+  Pourquoi : les retours des collègues et le contexte autour des exigences relèvent des commentaires et de la collaboration asynchrone que les utilisateurs d'Excalidraw peuvent attendre.
 
 ## Impact faible
-- Figma — 17/12/2026 — Figma in ChatGPT gets managed authorization — https://www.figma.com/release-notes/?title=managed-authorization-for-figma-in-chatgpt
-  Pourquoi : réglage d'administration réservé aux entreprises sous SSO SAML.
-- Figma — 16/12/2026 — Design system guidelines get easier to manage — https://www.figma.com/release-notes/?title=more-ways-to-manage-guidelines
-  Pourquoi : la gestion de design systems est éloignée du tableau blanc et des diagrammes.
+- Figma — 17/12/2026 — Managed authorization for Figma in ChatGPT — https://www.figma.com/release-notes/?title=managed-authorization-for-figma-in-chatgpt
+  Pourquoi : réglage d'administration réservé aux offres Enterprise et Organization sous SSO SAML.
 
 ## Rien de livré sur la période
-- tldraw : aucune release sur la période, à confirmer (pages GitHub et releases non ouvertes ; dernière version datée, SDK 5.7, du 02/12/2026).
-- Lucidchart : aucune release sur la période, à confirmer (page officielle non ouverte ; dernières notes, celles de novembre, publiées le 08/12/2026, rien trouvé par recherche web pour décembre).
+- Whimsical : aucune release sur la période (flux RSS officiel lu ; dernière release, « Agent attribution », du 03/12/2026).
+- tldraw : aucune release sur la période, à confirmer (pages officielles non ouvertes ; dernière version datée, SDK v5.7.0, du 02/12/2026).
+- Miro : aucune release sur la période, à confirmer (page officielle des annonces non ouverte ; dernier post « Product Updates » consacré à novembre 2026).
 
 ## Subagents en échec
-- miro-releases-fetcher : aucune page des annonces Miro n'a pu être ouverte (autorisation d'accès restée sans réponse), donc rien n'a pu être vérifié.
-- whimsical-releases-fetcher : aucune page des releases Whimsical n'a pu être ouverte (autorisation d'accès restée sans réponse), donc rien n'a pu être vérifié.
+- lucidchart-releases-fetcher : aucune page des nouveautés Lucid n'a pu être ouverte (autorisation d'accès restée sans réponse), donc la période n'a pas pu être vérifiée ; les dernières notes trouvées par recherche web sont celles de novembre 2026, date de publication inconnue.
 
-Notes : les releases Figma proviennent de la copie releases.sh du 22/12/2026, la page officielle n'ayant pas pu être ouverte ; une sortie du 22 ou du 23/12 a pu lui échapper.
+Notes : les releases Figma proviennent de la copie releases.sh du 24/12/2026 à 05:51 UTC, la page officielle n'ayant pas pu être ouverte ; une sortie plus tard le 24/12 a pu lui échapper.

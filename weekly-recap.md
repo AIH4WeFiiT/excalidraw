@@ -1,6 +1,6 @@
-# Récap concurrentiel — 25/12/2026
+# Récap concurrentiel — 27/12/2026
 
-Période couverte : du 18/12/2026 au 25/12/2026 (7 jours)
+Période couverte : du 20/12/2026 au 27/12/2026 (7 jours)
 
 ## Impact fort
 Aucune release.
@@ -12,10 +12,10 @@ Aucune release.
 Aucune release.
 
 ## Rien de livré sur la période
-- Figma : aucune release sur la période, à confirmer (page officielle non ouverte ; copie releases.sh du 24/12/2026, dernière release datée du 17/12/2026, le 25/12 non couvert).
-- Whimsical : aucune release sur la période (flux officiel lu, copie du 24/12/2026 ; dernière release, « Agent attribution », du 03/12/2026).
-- tldraw : aucune release sur la période, à confirmer (pages officielles non ouvertes ; dernier billet daté, « tldraw SDK 5.7 », du 02/12/2026, rien vérifié après le 23/12).
-- Miro : aucune release sur la période, à confirmer (page officielle des annonces non ouverte ; dernier post « Product Updates » consacré à novembre 2026, publié le 04/12/2026).
+Aucune des sources lues n'a pu être confirmée à jour au 27/12/2026.
 
-## Subagents en échec
-- lucidchart-releases-fetcher : aucune page des nouveautés Lucid n'a pu être ouverte (autorisation d'accès restée sans réponse), donc la période n'a pas pu être vérifiée ; les dernières notes trouvées par recherche web sont celles de novembre 2026.
+- Figma : aucune release trouvée sur la période (page officielle lue en partie ; dernières releases datées du 17/12/2026).
+- tldraw : aucune release du SDK trouvée sur la période (dernière version, v5.7.0, du 02/12/2026) ; l'application tldraw.com n'a pas pu être vérifiée.
+- Miro : aucune release trouvée sur la période (API du centre d'aide lue, page officielle des annonces en erreur 403 ; dernier article, « Laser pointer », du 08/12/2026).
+- Whimsical : aucune release trouvée sur la période (flux officiel lu ; dernière release, « Agent attribution », du 03/12/2026).
+- Lucidchart : aucune release trouvée sur la période (page officielle lue ; dernière note mensuelle, celle de novembre, publiée le 08/12/2026 ; la note de décembre n'est pas encore parue).

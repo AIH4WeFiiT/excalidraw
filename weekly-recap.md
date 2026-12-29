@@ -12,10 +12,8 @@ Aucune release.
 Aucune release.
 
 ## Rien de livré sur la période
-- Figma : aucune release sur la période, à confirmer (page officielle non ouverte ; copie releases.sh du 28/12/2026 à 11:24 UTC, dernière release datée du 17/12/2026, 28 et 29/12 non couverts).
-- Whimsical : aucune release sur la période (flux officiel lu ; dernière release, « Agent attribution », du 03/12/2026 ; page principale non ouverte).
-- tldraw : aucune release sur la période, à confirmer (tldraw.dev/releases et GitHub non ouverts ; dernière version datée, « tldraw SDK 5.7 », du 02/12/2026 ; rien de daté pour l'application tldraw.com).
-
-## Subagents en échec
-- miro-releases-fetcher : les trois sources officielles (centre d'aide Miro, son API, releasebot) n'ont pas pu être ouvertes faute d'autorisation, donc la période n'a pas pu être vérifiée.
-- lucidchart-releases-fetcher : aucune page des nouveautés Lucid (community.lucid.co, releasebot) n'a pu être ouverte faute d'autorisation, donc la période n'a pas pu être vérifiée.
+- Figma : aucune release sur la période (page officielle lue ; dernières releases vues le 17/12/2026).
+- tldraw : aucune release du SDK sur la période (page officielle et GitHub lus ; dernière version, v5.7.0, du 02/12/2026) ; application tldraw.com non vérifiée séparément.
+- Miro : aucune release sur la période (annonces officielles lues ; dernière, « Laser pointer », du 08/12/2026).
+- Whimsical : aucune release sur la période, à confirmer (la page officielle n'affiche pas de date ; la plus récente, « Agent attribution », est datée du 03/12 par un site tiers).
+- Lucidchart : aucune release sur la période (page officielle lue ; dernière note, celle de novembre, publiée le 08/12/2026).

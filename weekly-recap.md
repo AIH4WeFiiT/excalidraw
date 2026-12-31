@@ -3,7 +3,10 @@
 Période couverte : du 24/12/2026 au 31/12/2026 (7 jours)
 
 ## Impact fort
-Aucune release.
+- Lucidchart — 30/12/2026 — See where Lucid AI is working — https://community.lucid.co/product-updates/lucid-suite-release-notes-december-2026-14472
+  Pourquoi : l'IA modifie le diagramme en montrant et en bloquant la zone concernée pendant que le reste demeure modifiable, ce qui touche à la fois l'IA de diagrammes et l'édition collaborative.
+- Lucidchart — 30/12/2026 — BPMN improvements — https://community.lucid.co/product-updates/lucid-suite-release-notes-december-2026-14472
+  Pourquoi : touche directement les diagrammes et l'import/export, avec des icônes à taille réglable, des activités dépliables et un import/export BPMN qui conserve leur contenu.
 
 ## Impact moyen
 Aucune release.
@@ -12,10 +15,7 @@ Aucune release.
 Aucune release.
 
 ## Rien de livré sur la période
-- Figma : aucune release sur la période, à confirmer (page officielle non ouverte ; copie releases.sh du 30/12/2026, dernière release datée du 17/12/2026 ; 30 et 31/12 non couverts ; 8 releases sans date visibles sur une copie de figma.com/release-notes, non comptées faute de date).
-- tldraw : aucune release sur la période, à confirmer (tldraw.dev/releases et GitHub non ouverts ; dernière version datée via un miroir SourceForge : v5.7.0 du 02/12/2026).
-- Lucidchart : aucune release sur la période, à confirmer (dernières notes « Lucid Suite release notes | November 2026 » publiées le 08/12/2026 ; aucune note de décembre trouvée par recherche ; page community.lucid.co/product-updates non ouverte).
-
-## Subagents en échec
-- miro-releases-fetcher : aucune source (centre d'aide Miro, son API, releasebot) n'a pu être ouverte faute d'autorisation, donc la période n'a pas pu être vérifiée.
-- whimsical-releases-fetcher : whimsical.com/releases, sa page 2026 et releasebot n'ont pas pu être ouverts faute d'autorisation, et la recherche web n'a rien donné pour la période.
+- Figma : aucune release trouvée sur la période (dernières releases vues : 17/12/2026 ; page officielle lue en partie, 8 releases sur 61, fraîcheur de la copie non vérifiée).
+- tldraw : aucune release du SDK sur la période (dernière version : v5.7.0 du 02/12/2026) ; rien de confirmé pour l'application tldraw.com, qui n'a pas de notes propres sur les pages consultées.
+- Miro : aucune annonce créée sur la période dans la catégorie Product Announcements, seule source consultée (dernière annonce : Laser pointer, 08/12/2026).
+- Whimsical : aucune release datable sur la période, à confirmer (les pages officielles n'affichent pas de date ; la plus récente est 2026.15, Agent attribution : https://whimsical.com/releases/2026-15-agent-attribution).
